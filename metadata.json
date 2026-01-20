@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Millionaire Quest 2026",
+  "description": "A high-performance sales tracking engine for real estate professionals, featuring mission-based objectives, inventory management, and Gemini-powered sales assistance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
